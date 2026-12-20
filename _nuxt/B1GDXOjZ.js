@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{E as e,_ as t,h as n,k as r,m as i,n as a,r as o,t as s}from"#entry";var c={},l={class:`wrap`},u={"aria-label":`Main`},d=Object.assign(s(c,[[`render`,function(s,c){return e(),n(`header`,l,[c[4]||=i(`a`,{class:`brand`,href:`/#top`},`apiwatdev`,-1),i(`nav`,u,[c[1]||=i(`a`,{href:`/#about`},`About`,-1),c[2]||=i(`a`,{href:`/#work`},`Work`,-1),o(a,{to:`/blog/`},{default:r(()=>[...c[0]||=[t(`Blog`,-1)]]),_:1}),c[3]||=i(`a`,{href:`https://github.com/apiwatdev`},`GitHub ↗`,-1)])])}]]),{__name:`SiteHeader`});export{d as t};
