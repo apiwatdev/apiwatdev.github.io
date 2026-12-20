@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e={cover:`/studio.jpg`,path:`/blog/why-static-pages/`,category:`Web development`,title:`Why I chose static pages`,summary:`On publishing my personal website without a running Node.js server, and what happens when I need to fix a typo.`};export{e as t};
